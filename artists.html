@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Featured Artists | Elektrik Eel Festival</title>
+        <meta name="author" content="Ryan Nicholls">
+        <meta name="description" content="Elektrik Eel Festival - 3 Nights of Premium Artistry and hypnotic Craftsmanship">
+        <link rel="stylesheet" href="css/style.css">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+        <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,500;0,600;0,700;0,800;0,900;1,300;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+        <script src="https://kit.fontawesome.com/70bd4cc850.js" crossorigin="anonymous" defer></script>
+    </head>
+    <!-- == START BODY & MAIN PAGE WRAPPER == -->
+    <body>
+     <div class="main_container">
+        <!-- Header & Navigation -->
+        <header>
+            <!-- Header Logo (Links to Homepage)-->
+            <div id="logo">
+                <a href="index.html">
+                    <img src="img/logo-nav.svg" alt="Elektrik Eel Logo">
+                </a>
+            </div>
+            <!-- Hamburger Button (Hidden on Tablet/Desktop)-->
+             <button id="menu_toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+             </button>
+            <!-- Header Navigation Links -->
+            <nav id="main_nav">
+                <ul>
+                    <li><a class="main_nav_link" href="index.html#dates">Festival</a></li>
+                    <li><a class="main_nav_link" href="#artists.html">Artists</a></li>
+                    <li><a class="main_nav_link" href="index.html#merchandise">Merchandise</a></li>
+                    <li><a class="main_nav_link" href="#newsletter">Subscribe</a></li>
+                    <li><a class="main_nav_link nav_btn" href="#">Buy Tickets</a></li>
+                </ul>
+            </nav>
+        </header>
+        <!-- End Header -->
+        <!-- == MAIN CONTENT AREA == -->
+        <main>
+            <!-- Hero Banner -->
+            <div id="hero_banner">
+                <!-- Background Image Crossfade -->
+                <div class="marquee_container">
+                    <!-- Scene 1 Crowd Image -->
+                     <picture>
+                        <source media="(max-width: 599px)" srcset="img/img-hero-crowd-mobile.jpg">
+                        <source media="(max-width: 1023px)" srcset="img/img-hero-crowd-tablet.jpg">
+                        <img src="img/img-hero-crowd-desktop.jpg" alt="Hero Banner Scene 1" class="fade_img">
+                     </picture>
+                     <!-- Scene 2 Crowd Image -->
+                     <picture>
+                        <source media="(max-width: 599px)" srcset="img/img-hero-crowd-02-mobile.jpg">
+                        <source media="(max-width: 1023px)" srcset="img/img-hero-crowd-02-tablet.jpg">
+                        <img src="img/img-hero-crowd-02-desktop.jpg" alt="Hero Banner Scene 2" class="fade_img">
+                     </picture>
+                </div>
+                <!-- Hero Foreground Content (z-index: 2 Abover Slideshow) -->
+                <img src="img/logo-hero.svg" alt="Elektrik Eel Logo" class="logo_hero load_reveal">
+                <div class="hero_title load_reveal">
+                    <h1>FESTIVAL</h1><br><br>
+                </div>
+                <div class="hero_bottom load_reveal">
+                    <div class="hero_subtitle">
+                        <h2> 3 Nights of<br>Premiere Artistry <br>and hypnotic <br>craftsmanship</h2>
+                    </div>
+                    <a class="button" href="#">Buy Tickets</a>
+                </div>
+            </div>
+            <!-- End Hero Banner -->
+            <!-- == FEATURED ARTISTS SECTION == -->
+            <!-- Featured Artists Heading -->
+            <section id="featured_artists" class="featured_artists_title">
+                <h2>Featured Artists</h2>
+                <h3>International and National artists<br>locked in for this years show</h3>
+                <h4>Click on any Artist to Connect</h4>
+            </section>
+            <section class="featured_artists_container">
+            <!-- Artist Card 1: Richie Hawtin -->
+            <div id="richie-hawtin" class="featured_card">
+                <div class="img_wrapper">
+                    <img src="img/artists-richiehawtin-default.jpg" alt="Richie Hawtin" class="img_default">
+                    <img src="img/artists-richiehawtin-hover.jpg" alt="Rich Hawtin Hover" class="img_hover">
+                    <div class="artist_name_badge">
+                        <h3>Richie Hawtin</h3>
+                        <h4>(CA)</h4>
+                    </div>
+                    <div class="artist_socials_overlay">
+                        <a href="#" aria-label="Richie Hawtin on Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Richie Hawtin on YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" aria-label="Richie Hawtin on Spotify"><i class="fa-brands fa-spotify"></i></a>
+                    </div>
+                </div>
+            </div>
+            <!-- Artist Card 2: Surgeon -->
+            <div id="surgeon" class="featured_card">
+                <div class="img_wrapper">
+                    <img src="img/artists-surgeon-default.jpg" alt="Surgeon" class="img_default">
+                    <img src="img/artists-surgeon-hover.jpg" alt="Surgeon Hover" class="img_hover">
+                    <div class="artist_name_badge">
+                        <h3>Surgeon</h3>
+                        <h4>(UK)</h4>
+                    </div>
+                    <div class="artist_socials_overlay">
+                        <a href="#" aria-label="Surgeon on Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Surgeon on YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" aria-label="Surgeon on Spotify"><i class="fa-brands fa-spotify"></i></a>
+                    </div>
+                </div>
+            </div>
+            <!-- Artist Card 3: Oscar Mulero -->
+            <div id="oscar-mulero" class="featured_card">
+                <div class="img_wrapper">
+                    <img src="img/artists-oscarmulero-default.jpg" alt="Oscar Mulero" class="img_default">
+                    <img src="img/artists-oscarmulero-hover.jpg" alt="Oscar Mulero Hover" class="img_hover">
+                    <div class="artist_name_badge">
+                        <h3>Oscar Mulero</h3>
+                        <h4>(ES)</h4>
+                    </div>
+                    <div class="artist_socials_overlay">
+                        <a href="#" aria-label="Oscar Mulero on Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Oscar Mulero on YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" aria-label="Oscar Mulero on Spotify"><i class="fa-brands fa-spotify"></i></a>
+                    </div>
+                </div>
+            </div>
+            <!-- Artist Card 4: Robag Whrume -->
+            <div id="robag-whrume" class="featured_card">
+                <div class="img_wrapper">
+                    <img src="img/artists-robagwhrume-default.jpg" alt="Robah Whrume" class="img_default">
+                    <img src="img/artists-robagwhrume-hover.jpg" alt="Robah Whrume Hover" class="img_hover">
+                    <div class="artist_name_badge">
+                        <h3>Robag Whrume</h3>
+                        <h4>(DE)</h4>
+                    </div>
+                    <div class="artist_socials_overlay">
+                        <a href="#" aria-label="Robag Whrume on Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Robag Whrume on YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" aria-label="Robag Whrume on Spotify"><i class="fa-brands fa-spotify"></i></a>
+                    </div>
+                </div>
+            </div>
+            <!-- Artist Card 5: Robert Hood -->
+            <div id="robert-hood" class="featured_card">
+                <div class="img_wrapper">
+                    <img src="img/artists-roberthood-default.jpg" alt="Robert Hood" class="img_default">
+                    <img src="img/artists-roberthood-hover.jpg" alt="Robert Hood Hover" class="img_hover">
+                    <div class="artist_name_badge">
+                        <h3>Robert Hood</h3>
+                        <h4>(US)</h4>
+                    </div>
+                    <div class="artist_socials_overlay">
+                        <a href="#" aria-label="Robert Hood on Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Robert Hood on YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" aria-label="Robert Hood on Spotify"><i class="fa-brands fa-spotify"></i></a>
+                    </div>
+                </div>
+            </div>
+            <!-- Artist Card 6: Jock Boyd -->
+            <div class="featured_card">
+                <div class="img_wrapper">
+                    <img src="img/artists-jockboyd-default.jpg" alt="Jock Boyd" class="img_default">
+                    <img src="img/artists-jockboyd-hover.jpg" alt="Jock Boyd Hover" class="img_hover">
+                    <div class="artist_name_badge">
+                        <h3>Jock Boyd</h3>
+                        <h4>(AU)</h4>
+                    </div>
+                    <div class="artist_socials_overlay">
+                        <a href="#" aria-label="Jock Boyd on Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Jock Boyd on YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" aria-label="Jock Boyd on Spotify"><i class="fa-brands fa-spotify"></i></a>
+                    </div>
+                </div>
+            </div>
+            <!-- Artist Card 7: Peter McKinnon -->
+            <div class="featured_card">
+                <div class="img_wrapper">
+                    <img src="img/artists-petermckinnon-default.jpg" alt="Peter McKinnon" class="img_default">
+                    <img src="img/artists-petermckinnon-hover.jpg" alt="Peter McKinnon Hover" class="img_hover">
+                    <div class="artist_name_badge">
+                        <h3>Peter McKinnon</h3>
+                        <h4>(EU)</h4>
+                    </div>
+                    <div class="artist_socials_overlay">
+                        <a href="#" aria-label="Peter McKinnon on Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Peter McKinnon on YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" aria-label="Peter McKinnon on Spotify"><i class="fa-brands fa-spotify"></i></a>
+                    </div>
+                </div>
+            </div>
+            <!-- Artist Card 8: Boris Brejcha -->
+            <div class="featured_card">
+                <div class="img_wrapper">
+                    <img src="img/artists-borisbrejcha-default.jpg" alt="Boris Brejcha" class="img_default">
+                    <img src="img/artists-borisbrejcha-hover.jpg" alt="Boris Brejcha Hover" class="img_hover">
+                    <div class="artist_name_badge">
+                        <h3>Boris Brejcha</h3>
+                        <h4>(NE)</h4>
+                    </div>
+                    <div class="artist_socials_overlay">
+                        <a href="#" aria-label="Boris Brejcha on Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Boris Brejcha on YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" aria-label="Boris Brejcha on Spotify"><i class="fa-brands fa-spotify"></i></a>
+                    </div>
+                </div>
+            </div>
+            <!-- Artist Card 9: DJ Muller -->
+            <div class="featured_card">
+                <div class="img_wrapper">
+                    <img src="img/artists-djmuller-default.jpg" alt="DJ Muller" class="img_default">
+                    <img src="img/artists-djmuller-hover.jpg" alt="DJ Muller Hover" class="img_hover">
+                    <div class="artist_name_badge">
+                        <h3>DJ Muller</h3>
+                        <h4>(BR)</h4>
+                    </div>
+                    <div class="artist_socials_overlay">
+                        <a href="#" aria-label="DJ Muller on Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="DJ Muller on YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" aria-label="DJ Muller on Spotify"><i class="fa-brands fa-spotify"></i></a>
+                    </div>
+                </div>
+            </div>
+            <!-- Artist Card 10: DJ Rekab -->
+            <div class="featured_card">
+                <div class="img_wrapper">
+                    <img src="img/artists-djrekab-default.jpg" alt="DJ Rekab" class="img_default">
+                    <img src="img/artists-djrekab-hover.jpg" alt="DJ Rekab Hover" class="img_hover">
+                    <div class="artist_name_badge">
+                        <h3>DJ Rekab</h3>
+                        <h4>(UK)</h4>
+                    </div>
+                    <div class="artist_socials_overlay">
+                        <a href="#" aria-label="DJ Rekab on Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="DJ Rekab on YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" aria-label="DJ Rekab on Spotify"><i class="fa-brands fa-spotify"></i></a>
+                    </div>
+                </div>
+            </div>
+            <!-- Artist Card 11: Emperors -->
+            <div class="featured_card">
+                <div class="img_wrapper">
+                    <img src="img/artists-emperors-default.jpg" alt="Emperors" class="img_default">
+                    <img src="img/artists-emperors-hover.jpg" alt="Emperors Hover" class="img_hover">
+                    <div class="artist_name_badge">
+                        <h3>Emperors</h3>
+                        <h4>(AU)</h4>
+                    </div>
+                    <div class="artist_socials_overlay">
+                        <a href="#" aria-label="Emperors on Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Emperors on YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" aria-label="Emperors on Spotify"><i class="fa-brands fa-spotify"></i></a>
+                    </div>
+                </div>
+            </div>
+            <!-- Artist Card 12: The Chevelles -->
+            <div class="featured_card">
+                <div class="img_wrapper">
+                    <img src="img/artists-thechevelles-default.jpg" alt="The Chevelles" class="img_default">
+                    <img src="img/artists-thechevelles-hover.jpg" alt="The Chevelles Hover" class="img_hover">
+                    <div class="artist_name_badge">
+                        <h3>The Chevelles</h3>
+                        <h4>(AU)</h4>
+                    </div>
+                    <div class="artist_socials_overlay">
+                        <a href="#" aria-label="The Chevelles on Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="The Chevelles on YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" aria-label="The Chevelles on Spotify"><i class="fa-brands fa-spotify"></i></a>
+                    </div>
+                </div>
+            </div>
+            <!-- Artist Card 13: Coerce -->
+            <div class="featured_card">
+                <div class="img_wrapper">
+                    <img src="img/artists-coerce-default.jpg" alt="Coerce" class="img_default">
+                    <img src="img/artists-coerce-hover.jpg" alt="Coerce Hover" class="img_hover">
+                    <div class="artist_name_badge">
+                        <h3>Coerce</h3>
+                        <h4>(AU)</h4>
+                    </div>
+                    <div class="artist_socials_overlay">
+                        <a href="#" aria-label="Coerce on Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Coerce on YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" aria-label="Coerce on Spotify"><i class="fa-brands fa-spotify"></i></a>
+                    </div>
+                </div>
+            </div>
+            <!-- Artist Card 14: Femme Fatales -->
+            <div class="featured_card">
+                <div class="img_wrapper">
+                    <img src="img/artists-femmefatales-default.jpg" alt="Femme Fatales" class="img_default">
+                    <img src="img/artists-femmefatales-hover.jpg" alt="Femme Fatales Hover" class="img_hover">
+                    <div class="artist_name_badge">
+                        <h3>Femme Fatales</h3>
+                        <h4>(AU)</h4>
+                    </div>
+                    <div class="artist_socials_overlay">
+                        <a href="#" aria-label="Femme Fatales on Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Femme Fatales on YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" aria-label="Femme Fatales on Spotify"><i class="fa-brands fa-spotify"></i></a>
+                    </div>
+                </div>
+            </div>
+            <!-- Artist Card 15: Hawks of Alba -->
+            <div class="featured_card">
+                <div class="img_wrapper">
+                    <img src="img/artists-hawksofalba-default.jpg" alt="Hawks of Alba" class="img_default">
+                    <img src="img/artists-hawksofalba-hover.jpg" alt="Hawks of Alba Hover" class="img_hover">
+                    <div class="artist_name_badge">
+                        <h3>Hawks of Alba</h3>
+                        <h4>(AU)</h4>
+                    </div>
+                    <div class="artist_socials_overlay">
+                        <a href="#" aria-label="Hawks of Alba on Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Hawks of Alba on YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" aria-label="Hawks of Alba on Spotify"><i class="fa-brands fa-spotify"></i></a>
+                    </div>
+                </div>
+            </div>
+            <!-- Artist Card 16: The Thieves -->
+            <div class="featured_card">
+                <div class="img_wrapper">
+                    <img src="img/artists-thethieves-default.jpg" alt="The Thieves" class="img_default">
+                    <img src="img/artists-thethieves-hover.jpg" alt="The Thieves Hover" class="img_hover">
+                    <div class="artist_name_badge">
+                        <h3>The Thieves</h3>
+                        <h4>(AU)</h4>
+                    </div>
+                    <div class="artist_socials_overlay">
+                        <a href="#" aria-label="The Thieves on Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="The Thieves on YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" aria-label="The Thieves on Spotify"><i class="fa-brands fa-spotify"></i></a>
+                    </div>
+                </div>
+            </div>
+            <!-- Artist Card 17: Aforemention -->
+            <div class="featured_card">
+                <div class="img_wrapper">
+                    <img src="img/artists-aforemention-default.jpg" alt="Aforemention" class="img_default">
+                    <img src="img/artists-aforemention-hover.jpg" alt="Aforemention Hover" class="img_hover">
+                    <div class="artist_name_badge">
+                        <h3>Aforemention</h3>
+                        <h4>(FR)</h4>
+                    </div>
+                    <div class="artist_socials_overlay">
+                        <a href="#" aria-label="Aforemention on Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Aforemention on YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" aria-label="Aforemention on Spotify"><i class="fa-brands fa-spotify"></i></a>
+                    </div>
+                </div>
+            </div>
+            </section>
+            <!-- End of Featured Artist Section -->
+            <!-- == PLAYLIST SECTION == -->
+            <section class="playlist_section">
+                <div class="playlist_wrapper">
+                    <!-- Section Title & Sub Title -->
+                    <h2>The Official<br>Elektrik Eel<br>Festival Playlist</h2>
+                    <h3>Listen to tracks from the lineup before the show.</h3>
+                    <!-- Responsive Spotify Player (Dark Theme & Lazy Loaded) -->
+                    <div class="spotify_container">
+                        <iframe
+                        title="Official Elektrik Eel Festival Playlist"
+                        src="https://open.spotify.com/embed/playlist/0h0ho7qFf80jP1E0hCE93S?utm_source=generator&theme=0"
+                        allowfullscreen
+                        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                        loading="lazy">
+                    </iframe>
+                    </div>
+                </div>
+            </section>
+            <!-- End of Playlist Section -->
+            <!-- == GALLERY SLIDESHOW SECTION == -->   
+            <!-- Gallery Heading -->
+            <section id="festival_gallery" class="gallery_title">
+                <h2>The Gallery</h2>
+                <h3>Previous Events</h3>
+                <h4>Experience the Atmosphere</h4>
+            </section>
+            <div class="gallery_container">
+                <div class="gallery_carousel">
+                    <!-- Left Chevron Arrow -->
+                     <button type="button" class="carousel_arrow prev_arrow" aria-label="Previous Slide">
+                        <i class="fa-solid fa-chevron-left"></i>
+                     </button>
+                     <div class="carousel_viewport">
+                        <!-- Slide 1 (Starts Active) -->
+                         <div class="carousel_slide active">
+                            <img src="img/gallery-01-default.jpg" alt="Elektric Eel Crowd Image 01" class="img_default">
+                            <img src="img/gallery-01-hover.jpg" alt="Elektric Eel Crowd Image 01 Hover Effect" class="img_hover">
+                         </div>
+                         <!-- Slide 2 -->
+                         <div class="carousel_slide">
+                            <img src="img/gallery-02-default.jpg" alt="Elektric Eel Crowd Image 02" class="img_default" loading="lazy">
+                            <img src="img/gallery-02-hover.jpg" alt="Elektric Eel Crowd Image 02 Hover Effect" class="img_hover" loading="lazy">
+                         </div>
+                          <!-- Slide 3 -->
+                         <div class="carousel_slide">
+                            <img src="img/gallery-03-default.jpg" alt="Elektric Eel Crowd Image 03" class="img_default" loading="lazy">
+                            <img src="img/gallery-03-hover.jpg" alt="Elektric Eel Crowd Image 03 Hover Effect" class="img_hover" loading="lazy">
+                         </div>
+                          <!-- Slide 4 -->
+                         <div class="carousel_slide">
+                            <img src="img/gallery-04-default.jpg" alt="Elektric Eel Crowd Image 04" class="img_default" loading="lazy">
+                            <img src="img/gallery-04-hover.jpg" alt="Elektric Eel Crowd Image 04 Hover Effect" class="img_hover" loading="lazy">
+                         </div>
+                          <!-- Slide 5 -->
+                         <div class="carousel_slide">
+                            <img src="img/gallery-05-default.jpg" alt="Elektric Eel Crowd Image 05" class="img_default" loading="lazy">
+                            <img src="img/gallery-05-hover.jpg" alt="Elektric Eel Crowd Image 05 Hover Effect" class="img_hover" loading="lazy">
+                         </div>
+                     </div>
+                     <!-- Right Chevron Arrow -->
+                     <button type="button" class="carousel_arrow next_arrow" aria-label="Next Slide">
+                        <i class="fa-solid fa-chevron-right"></i>
+                     </button>
+                     <div class="carousel_dots">
+                        <button type="button" class="carousel_dot active" data-slide="0" aria-label="Slide 1"></button>
+                        <button type="button" class="carousel_dot" data-slide="1" aria-label="Slide 2"></button>
+                        <button type="button" class="carousel_dot" data-slide="2" aria-label="Slide 3"></button>
+                        <button type="button" class="carousel_dot" data-slide="3" aria-label="Slide 4"></button>
+                        <button type="button" class="carousel_dot" data-slide="4" aria-label="Slide 5"></button>
+                     </div>
+                </div>
+            </div> 
+            <!-- End of Festival Gallery Section -->
+            <!-- == THE NEWSLETTER SECTION == -->   
+            <!-- Newsletter Heading -->
+            <section id="newsletter" class="newsletter_title">
+                <h2>The Newsletter</h2>
+                <h3>Subscribe</h3>
+                <h4>Music News  |  Pre-Sales  |  Competitions  |  Playlists  |  Exclusive Events</h4>
+            </section> 
+            <!-- Newsletter Cover & Signup Form -->
+            <section class="newsletter_container">
+                <!-- Newsletter Left Column (Cover Image) -->
+                <div class="newsletter_img_card">
+                    <img src="img/newsletter-cover.jpg" alt="Newsletter Cover">
+                </div>
+                <!-- Newsletter Right Column (Logo, Dividers & Signup Form) -->
+                <div class="newsletter_content">
+                    <div class="newsletter_logo">
+                        <img src="img/logo-nav.svg" alt="Elektrik Eel Festival Logo">
+                    </div>
+                    <hr class="newsletter_divider">
+                    <h4 class="newsletter_signup_text">
+                        Want the best of Elektrik Eel delivered on the weekly?<br>
+                        Sign up for our Newsletter here.<br></h4>
+                    <p class="newsletter_signup_subtext">
+                        Share your Email and get the best <br>of Elektrik Eel on the weekly.</p>
+                    <hr class="newsletter_divider">
+                    <!-- Email Subscription Form -->
+                    <form class="signup_form">
+                        <div class="form_input_container">
+                            <i class="fa-regular fa-envelope signup_icon"></i>
+                            <input type="email" placeholder="Enter your email" required>
+                        </div>
+                        <p class="terms_text">
+                            By signing up, you agree to our <a href="#">Terms of use</a>.
+                        </p>
+                        <hr class="newsletter_divider">
+                        <button type="submit" class="submit_btn">SIGN ME UP</button>
+                    </form>
+                </div>
+            </section>
+            <!-- End Newsletter Section -->
+        </main>
+        <!-- End Main Content Area -->
+        <!-- == FOOTER SECTION == -->
+        <footer>
+            <!-- Footer Banner -->
+            <div class="bottom_banner">
+                <picture>
+                    <source media="(max-width: 599px)" srcset="img/img-hero-crowd-bottom-mobile.jpg">
+                    <source media="(max-width: 1023px)" srcset="img/img-hero-crowd-bottom-tablet.jpg">
+                    <img src="img/img-hero-crowd-bottom-desktop.jpg" alt="Elektrik eel Festival Banner">
+                </picture>
+            </div>
+            <div class="footer_container">
+                <div class="footer_top_row">
+                    <!-- Left Footer Group (Logo, Socials, Divider, Legal & Acknowledgement) -->
+                    <div class="footer_left_group">
+                        <!-- Footer Logo -->
+                        <div id="footer_logo">    
+                            <img src="img/logo-footer.svg" alt="Elektrik Eel Logo">
+                        </div>
+                        <!-- Social Media Icon Links -->
+                        <div class="footer_socials">
+                            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                            <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                            <a href="#"><i class="fa-brands fa-spotify"></i></a>
+                        </div>
+                        <hr class="footer_divider">
+                        <!-- Footer Legal & Site Links -->
+                        <ul class="footer_legal_container">
+                            <li><a class="footer_legal_link" href="#">Privacy Policy</a></li>
+                            <li><a class="footer_legal_link" href="#">Code of Conduct</a></li>
+                            <li><a class="footer_legal_link" href="#">Terms of Service</a></li>
+                            <li><a class="footer_legal_link" href="#">Contact</a></li>
+                            <li><a class="footer_legal_link" href="#">Careers</a></li>
+                            <li><a class="footer_legal_link" href="#">Newsletter</a></li>
+                            <li><a class="footer_legal_link" href="#">Sitemap</a></li>
+                        </ul>
+                        <!-- Acknowledgement of Country and Copyright -->
+                        <div id="footer_legal">
+                            <p class="acknowledgement">
+                            <strong>Elektrik Eel Festival</strong> acknowledges the Traditional Owners of Country and land on which we work. 
+                            We pay our respects to Elders past, present, and emerging. 
+                            We recognise their continuing connection to land, waters, and community.
+                            It always was and always will be, Aboriginal land.
+                            </p>
+                            <p class="copyright">
+                            <strong>© 2026 Elektrik Eel Festival. All rights reserved.</strong>
+                            </p>
+                        </div>
+                    </div>
+                    <!-- End Footer Left Column Group -->
+                    <!-- Footer Right Column Group (Site Search & Collapsible Accordion Info) -->
+                    <div class="footer_right_group">
+                        <!-- Seach Bar -->
+                        <div class="footer_search_wrapper">
+                            <i class="fa-solid fa-magnifying-glass footer_search_icon"></i>
+                            <input type="text" placeholder="Search the site..." class="footer_search_input">
+                        </div>
+                        <!-- Collapsible "See More Information" Accordion Dropdown -->
+                        <div class="footer_info_column">
+                            <h3 id="footer_info_toggle" aria-expanded="false">
+                                See More Information <i class="fa-solid fa-circle-chevron-down"></i>
+                            </h3>
+                            <ul id="footer_info_list">
+                                <li><a href="#">Tickets</a></li>
+                                <li><a href="#featured_artists">Artists</a></li>
+                                <li><a href="index.html#dates">Festival Info</a></li>
+                                <li><a href="#">Travel</a></li>
+                                <li><a href="index.html#merchandise">Merchandise</a></li>
+                                <li><a href="#">Socials</a></li>
+                                <li><a href="#">Contact</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- End Footer Right Column Group -->
+                </div>
+            </div>
+        </footer>
+        <!-- End of Footer -->
+    </div>
+    <!-- End Main Page Wrapper -->
+    <!-- Floating Scroll to Top Button -->
+    <button id="scroll_top_btn" aria-label="Scroll back to top">
+        <i class="fa-solid fa-circle-chevron-up"></i>
+    </button>
+    <!-- jQuery Interactions (Menu, Accordion, Card Toggles & Scroll to Top)-->
+    <script src="js/script.js"></script>
+</body>
+</html>
