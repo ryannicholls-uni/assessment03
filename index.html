@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Elektrik Eel Festival</title>
+        <meta name="author" content="Ryan Nicholls">
+        <meta name="description" content="Elektrik Eel Festival - 3 Nights of Premium Artistry and Hypnotic Craftsmanship">
+        <link rel="stylesheet" href="css/style.css">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+        <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,500;0,600;0,700;0,800;0,900;1,300;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+        <script src="https://kit.fontawesome.com/70bd4cc850.js" crossorigin="anonymous" defer></script>
+    </head>
+    <!-- == START BODY & MAIN PAGE WRAPPER == -->
+    <body>
+     <div class="main_container">
+        <!-- Header & Navigation -->
+        <header>
+            <!-- Header Logo (Links to Homepage)-->
+            <div id="logo">
+                <a href="index.html">
+                    <img src="img/logo-nav.svg" alt="Elektrik Eel Logo">
+                </a>
+            </div>
+            <!-- Hamburger Button (Hidden on Tablet/Desktop)-->
+             <button id="menu_toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+             </button>
+            <!-- Header Navigation Links -->
+            <nav id="main_nav">
+                <ul>
+                    <li><a class="main_nav_link" href="#dates">Festival</a></li>
+                    <li><a class="main_nav_link" href="artists.html">Artists</a></li>
+                    <li><a class="main_nav_link" href="#merchandise">Merchandise</a></li>
+                    <li><a class="main_nav_link" href="#newsletter">Subscribe</a></li>
+                    <li><a class="main_nav_link nav_btn" href="#">Buy Tickets</a></li>
+                </ul>
+            </nav>
+        </header>
+        <!-- End Header -->
+        <!-- == MAIN CONTENT AREA == -->
+        <main>
+            <!-- Hero Banner -->
+            <div id="hero_banner">
+                <!-- Background Image Crossfade -->
+                <div class="marquee_container">
+                    <!-- Scene 1 Crowd Image -->
+                     <picture>
+                        <source media="(max-width: 599px)" srcset="img/img-hero-crowd-mobile.jpg">
+                        <source media="(max-width: 1023px)" srcset="img/img-hero-crowd-tablet.jpg">
+                        <img src="img/img-hero-crowd-desktop.jpg" alt="Hero Banner Scene 1" class="fade_img">
+                     </picture>
+                     <!-- Scene 2 Crowd Image -->
+                     <picture>
+                        <source media="(max-width: 599px)" srcset="img/img-hero-crowd-02-mobile.jpg">
+                        <source media="(max-width: 1023px)" srcset="img/img-hero-crowd-02-tablet.jpg">
+                        <img src="img/img-hero-crowd-02-desktop.jpg" alt="Hero Banner Scene 2" class="fade_img">
+                     </picture>
+                </div>
+                <!-- Hero Foreground Content (z-index: 2 Abover Slideshow) -->
+                <img src="img/logo-hero.svg" alt="Elektrik Eel Logo" class="logo_hero load_reveal">
+                <div class="hero_title load_reveal">
+                    <h1>FESTIVAL</h1><br><br>
+                </div>
+                <div class="hero_bottom load_reveal">
+                    <div class="hero_subtitle">
+                        <h2> 3 Nights of<br>Premiere Artistry <br>and hypnotic <br>craftsmanship</h2>
+                    </div>
+                    <a class="button" href="#">Buy Tickets</a>
+                </div>
+            </div>
+            <!-- End Hero Banner -->
+            <!-- == THE DATES SECTION == -->
+            <!-- Dates Heading -->
+            <section id="dates" class="dates_title">
+                <h2>The Dates</h2>
+                <h3>Brisbane  |  Sydney  |  Melbourne</h3>
+            </section>
+            <!-- Dates 4 Column Card Grid -->
+            <div class="dates_container">
+                <!-- Dates Card 1: Brisbane -->
+                <div class="dates_card">
+                    <div class="img_wrapper">
+                        <img src="img/dates-brisbane-default.jpg" alt="Brisbane" class="img_default">
+                        <img src="img/dates-brisbane-hover.jpg" alt="Brisbane" class="img_hover">
+                        <div class="img_overlay">
+                            Brisbane | Dec 19
+                        </div>
+                    </div>
+                    <div class="card_info">
+                        <h3>Brisbane</h3>
+                        <h4><strong>Dec 19th</strong><br>
+                        The Family,<br> 
+                        Fortitude Valley,<br> 
+                        <strong>Starts 10PM</strong></h4>
+                        <a href="#">Ticket Info</a>
+                    </div>
+                </div>
+                <!-- Dates Card 2: Sydney -->
+                <div class="dates_card">
+                    <div class="img_wrapper">
+                        <img src="img/dates-sydney-default.jpg" alt="Sydney" class="img_default">
+                        <img src="img/dates-sydney-hover.jpg" alt="Sydney" class="img_hover">
+                        <div class="img_overlay">
+                            Sydney | Dec 20
+                        </div>
+                    </div>
+                    <div class="card_info">
+                        <h3>Sydney</h3>
+                        <h4><strong>Dec 20th</strong><br>
+                        S.A.S.H,<br> 
+                        CBD,<br> 
+                        <strong>Starts 10PM</strong></h4>
+                        <a href="#">Ticket Info</a>
+                    </div>
+                </div>
+                <!-- Dates Card 3: Melbourne -->
+                <div class="dates_card">
+                    <div class="img_wrapper">
+                        <img src="img/dates-melbourne-default.jpg" alt="Melbourne" class="img_default">
+                        <img src="img/dates-melbourne-hover.jpg" alt="Melbourne" class="img_hover">
+                        <div class="img_overlay">
+                            Melbourne | Dec 21
+                        </div>
+                    </div>
+                    <div class="card_info">
+                        <h3>Melbourne</h3>
+                        <h4><strong>Dec 21st</strong><br>
+                        New Guernica,<br> 
+                        CBD,<br> 
+                        <strong>Starts 10PM</strong></h4>
+                        <a href="#">Ticket Info</a>
+                    </div>
+                </div>
+                <!-- Dates Card 4: Early Bird Tickets -->
+                <div class="dates_card">
+                    <div class="img_wrapper">
+                        <img src="img/dates-tickets-default.jpg" alt="Tickets" class="img_default">
+                        <img src="img/dates-tickets-hover.jpg" alt="Tickets" class="img_hover">
+                        <div class="img_overlay">
+                            Early Bird Tickets
+                        </div>
+                    </div>
+                    <div class="card_info">
+                        <h3>Early Bird Tickets</h3>
+                        <h4><strong>$129</strong><br>
+                        Early Bird<br> 
+                        <strong>$159</strong><br> 
+                        At the door</h4>
+                        <a href="#">Buy Tickets</a>
+                    </div>
+                </div>
+            </div>
+            <!-- End Dates Section -->
+            <!-- == THE LINEUP SECTION == -->
+            <!-- Lineup Heading -->   
+            <section class="lineup_title">
+                <h2>The Lineup</h2>
+                <h3>Featuring</h3>
+                <h4>Acid house  |  Chicago house  |  Deep House <span class="genre_break"> | </span> Tribal House  |  Dark Electro  |  Industrial</h4>
+            </section>
+            <!-- Lineup 3 Column Artist Card Grid -->
+            <div class="lineup_container">
+                <!-- Lineup Card 1: Artist Richie Hawtin -->
+                <div class="lineup_card">
+                    <div class="img_wrapper">
+                        <img src="img/lineup-richiehawtin-default.jpg" alt="Richie Hawtin" class="img_default">
+                        <img src="img/lineup-richiehawtin-bw-hover.jpg" alt="Richie Hawtin" class="img_hover">
+                        <div class="img_overlay">
+                            <h2><a href="artists.html#richie-hawtin">Richie Hawtin</a></h2>
+                            <h3>Canada</h3>
+                        </div>
+                    </div>
+                </div>
+                <!-- Lineup Card 2: Artist Surgeon -->
+                <div class="lineup_card">
+                    <div class="img_wrapper">
+                        <img src="img/lineup-surgeon-default.jpg" alt="Surgeon" class="img_default">
+                        <img src="img/lineup-surgeon-bw-hover.jpg" alt="Surgeon" class="img_hover">
+                        <div class="img_overlay">
+                            <h2><a href="artists.html#surgeon">Surgeon</a></h2>
+                            <h3>UK</h3>
+                        </div>
+                    </div>
+                </div>
+                <!-- Lineup Card 3: Artist Oscar Mulero -->
+                <div class="lineup_card">
+                    <div class="img_wrapper">
+                        <img src="img/lineup-oscarmulero-default.jpg" alt="Oscar Mulero" class="img_default">
+                        <img src="img/lineup-oscarmulero-bw-hover.jpg" alt="Oscar Mulero" class="img_hover">
+                        <div class="img_overlay">
+                            <h2><a href="artists.html#oscar-mulero">Oscar Mulero</a></h2>
+                            <h3>Spain</h3>
+                        </div>
+                    </div>
+                </div>
+                <!-- Lineup Card 4: Artist Robag Wruhme -->
+                <div class="lineup_card">
+                    <div class="img_wrapper">
+                        <img src="img/lineup-robagwruhme-default.jpg" alt="Robag Wruhme" class="img_default">
+                        <img src="img/lineup-robagwruhme-bw-hover.jpg" alt="Robag Wruhme" class="img_hover">
+                        <div class="img_overlay">
+                            <h2><a href="artists.html#robag-wruhme">Robag Wruhme</a></h2>
+                            <h3>Germany</h3>
+                        </div>
+                    </div>
+                </div>
+                <!-- Lineup Card 5: Artist Robert Hood -->
+                <div class="lineup_card">
+                    <div class="img_wrapper">
+                        <img src="img/lineup-roberthood-default.jpg" alt="Robert Hood" class="img_default">
+                        <img src="img/lineup-roberthood-bw-hover.jpg" alt="Robert Hood" class="img_hover">
+                        <div class="img_overlay">
+                            <h2><a href="artists.html#robert-hood">Robert Hood</a></h2>
+                            <h3>USA</h3>
+                        </div>
+                    </div>
+                </div>
+                <!-- Lineup Card 6: Artist View More -->
+                <div class="lineup_card">
+                    <div class="img_wrapper">
+                        <img src="img/lineup-misc-default.jpg" alt="View More" class="img_default">
+                        <img src="img/lineup-misc-bw-hover.jpg" alt="View More" class="img_hover">
+                        <div class="img_overlay">
+                            <h2><a href="artists.html">More Info</a></h2>
+                            <h3>View Lineup</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- End Lineup Section -->
+            <!-- == THE MERCHANDISE SECTION == -->
+            <!-- Merch Heading -->   
+            <section id="merchandise" class="merch_title">
+                <h2>The Merchandise</h2>
+                <h3>Featuring</h3>
+                <h4>Tees  |  Caps  |  Totes  |  Posters</h4>
+            </section>
+            <!-- Merchandise 4 Column Product Grid -->
+            <div class="merch_container">
+                <!-- Merch Card 1: Product Distressed Tee -->
+                <div class="merch_card">
+                    <div class="img_wrapper">
+                        <img src="img/merch-tee.jpg" alt="Merch Tee">
+                    </div>
+                    <div class="merch_info">
+                        <h3>Distressed Tee</h3>
+                        <h4><strong>Distressed Festival Tee</strong><br>
+                        Unisex Tee<br> 
+                        Sizes S - 3XL<br> 
+                        <strong>$30</strong></h4>
+                        <a href="#">More Info</a>
+                    </div>
+                </div>
+                <!-- Merch Card 2: Product Snapback Cap -->
+                <div class="merch_card">
+                    <div class="img_wrapper">
+                        <img src="img/merch-cap.jpg" alt="Merch Cap">
+                    </div>
+                    <div class="merch_info">
+                        <h3>Snapback Cap</h3>
+                        <h4><strong>Embroidered Festival Cap</strong><br>
+                        Unisex - Fits Most<br> 
+                        Embroidered Logo<br> 
+                        <strong>$30</strong></h4>
+                        <a href="#">More Info</a>
+                    </div>
+                </div>
+                <!-- Merch Card 3: Product Tote Bag -->
+                <div class="merch_card">
+                    <div class="img_wrapper">
+                        <img src="img/merch-tote.jpg" alt="Tote Bag">
+                    </div>
+                    <div class="merch_info">
+                        <h3>Tote Bag</h3>
+                        <h4><strong>Canvas Festival Tote Bag</strong><br>
+                        2026 Festival Tote Bag<br> 
+                        Premium Canvas Tote<br> 
+                        <strong>$25</strong></h4>
+                        <a href="#">More Info</a>
+                    </div>
+                </div>
+                <!-- Merch Card 4: Product Poster -->
+                <div class="merch_card">
+                    <div class="img_wrapper">
+                        <img src="img/merch-poster.jpg" alt="Merch Poster">
+                    </div>
+                    <div class="merch_info">
+                        <h3>Poster</h3>
+                        <h4><strong>A2 Folded Festival Poster</strong><br>
+                        2026 Festival Poster<br> 
+                        Premium Print<br> 
+                        <strong>$10</strong></h4>
+                        <a href="#">More Info</a>
+                    </div>
+                </div>
+            </div>
+            <!-- End of Merchandise Section -->
+            <!-- == THE NEWSLETTER SECTION == -->   
+            <!-- Newsletter Heading -->
+            <section id="newsletter" class="newsletter_title">
+                <h2>The Newsletter</h2>
+                <h3>Subscribe</h3>
+                <h4>Music News  |  Pre-Sales  |  Competitions <span class="genre_break"> | </span> Playlists  |  Exclusive Events</h4>
+            </section> 
+            <!-- Newsletter Cover & Signup Form -->
+            <div class="newsletter_container">
+                <!-- Newsletter Left Column (Cover Image) -->
+                <div class="newsletter_img_card">
+                    <img src="img/newsletter-cover.jpg" alt="Newsletter Cover">
+                </div>
+                <!-- Newsletter Right Column (Logo, Dividers & Signup Form) -->
+                <div class="newsletter_content">
+                    <div class="newsletter_logo">
+                        <img src="img/logo-nav.svg" alt="Elektrik Eel Festival Logo">
+                    </div>
+                    <hr class="newsletter_divider">
+                    <h4 class="newsletter_signup_text">
+                        Want the best of Elektrik Eel delivered on the weekly?<br>
+                        Sign up for our Newsletter here.<br></h4>
+                    <p class="newsletter_signup_subtext">
+                        Share your Email and get the best <br>of Elektrik Eel on the weekly.</p>
+                    <hr class="newsletter_divider">
+                    <!-- Email Subscription Form -->
+                    <form class="signup_form">
+                        <div class="form_input_container">
+                            <i class="fa-regular fa-envelope signup_icon"></i>
+                            <input type="email" placeholder="Enter your email" aria-label="Email Address" required>
+                        </div>
+                        <p class="terms_text">
+                            By signing up, you agree to our <a href="#">Terms of use</a>.
+                        </p>
+                        <hr class="newsletter_divider">
+                        <button type="submit" class="submit_btn">SIGN ME UP</button>
+                    </form>
+                </div>
+            </div>
+            <!-- End Newsletter Section -->
+        </main>
+        <!-- End Main Content Area -->
+        <!-- == FOOTER SECTION == -->
+        <footer>
+            <!-- Footer Banner -->
+            <div class="bottom_banner">
+                <picture>
+                    <source media="(max-width: 599px)" srcset="img/img-hero-crowd-bottom-mobile.jpg">
+                    <source media="(max-width: 1023px)" srcset="img/img-hero-crowd-bottom-tablet.jpg">
+                    <img src="img/img-hero-crowd-bottom-desktop.jpg" alt="Elektrik Eel Festival Banner">
+                </picture>
+            </div>
+            <div class="footer_container">
+                <div class="footer_top_row">
+                    <!-- Left Footer Group (Logo, Socials, Divider, Legal & Acknowledgement) -->
+                    <div class="footer_left_group">
+                        <!-- Footer Logo -->
+                        <div id="footer_logo">    
+                            <img src="img/logo-footer.svg" alt="Elektrik Eel Logo">
+                        </div>
+                        <!-- Social Media Icon Links -->
+                        <div class="footer_socials">
+                            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                            <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                            <a href="#" aria-label="Spotify"><i class="fa-brands fa-spotify"></i></a>
+                        </div>
+                        <hr class="footer_divider">
+                        <!-- Footer Legal & Site Links -->
+                        <ul class="footer_legal_container">
+                            <li><a class="footer_legal_link" href="#">Privacy Policy</a></li>
+                            <li><a class="footer_legal_link" href="#">Code of Conduct</a></li>
+                            <li><a class="footer_legal_link" href="#">Terms of Service</a></li>
+                            <li><a class="footer_legal_link" href="#">Contact</a></li>
+                            <li><a class="footer_legal_link" href="#">Careers</a></li>
+                            <li><a class="footer_legal_link" href="#">Newsletter</a></li>
+                            <li><a class="footer_legal_link" href="#">Sitemap</a></li>
+                        </ul>
+                        <!-- Acknowledgement of Country and Copyright -->
+                        <div id="footer_legal">
+                            <p class="acknowledgement">
+                            <strong>Elektrik Eel Festival</strong> acknowledges the Traditional Owners of Country and land on which we work. 
+                            We pay our respects to Elders past, present, and emerging. 
+                            We recognise their continuing connection to land, waters, and community.
+                            It always was and always will be, Aboriginal land.
+                            </p>
+                            <p class="copyright">
+                            <strong>© 2026 Elektrik Eel Festival. All rights reserved.</strong>
+                            </p>
+                        </div>
+                    </div>
+                    <!-- End Footer Left Column Group -->
+                    <!-- Footer Right Column Group (Site Search & Collapsible Accordion Info) -->
+                    <div class="footer_right_group">
+                        <!-- Search Bar -->
+                        <div class="footer_search_wrapper">
+                            <i class="fa-solid fa-magnifying-glass footer_search_icon"></i>
+                            <input type="text" placeholder="Search the site..." aria-label="Search the site" class="footer_search_input">
+                        </div>
+                        <!-- Collapsible "See More Information" Accordion Dropdown -->
+                        <div class="footer_info_column">
+                            <h3 id="footer_info_toggle" aria-expanded="false">
+                                See More Information <i class="fa-solid fa-circle-chevron-down"></i>
+                            </h3>
+                            <ul id="footer_info_list">
+                                <li><a href="#">Tickets</a></li>
+                                <li><a href="artists.html#featured_artists">Artists</a></li>
+                                <li><a href="#dates">Festival Info</a></li>
+                                <li><a href="#footer_socials">Travel</a></li>
+                                <li><a href="#merchandise">Merchandise</a></li>
+                                <li><a href="#footer_socials">Socials</a></li>
+                                <li><a href="#footer_socials">Contact</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- End Footer Right Column Group -->
+                </div>
+            </div>
+        </footer>
+        <!-- End of Footer -->
+    </div>
+    <!-- End Main Page Wrapper -->
+    <!-- Floating Scroll to Top Button -->
+    <button type="button" id="scroll_top_btn" aria-label="Scroll back to top">
+        <i class="fa-solid fa-circle-chevron-up"></i>
+    </button>
+    <!-- jQuery Interactions (Menu, Accordion, Card Toggles & Scroll to Top)-->
+    <script src="js/script.js"></script>
+    </body>
+</html>
